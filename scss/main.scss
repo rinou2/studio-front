@@ -27,3 +27,33 @@ footer.footer {
     margin-bottom: 0;
   }
 }
+
+.hero {
+  padding: 48px 0;
+
+  h1 {
+    font-size: 56px;
+    font-weight: 800;
+  }
+
+  .hero-texte {
+    font-size: 18px;
+    color: #55605A;
+  }
+}
+
+.photo {
+  background-color: #DCE5DF;
+  background-size: cover;
+}
+
+.photo-hero { height: 435px; }
+.photo-galerie { height: 274px; }
+
+.photo-studio { background-image: url(../images/studio.jpg); }
+.photo-salle-soleil { background-image: url(../images/salle-soleil.jpg); }
+.photo-vinyasa { background-image: url(../images/vinyasa.jpg); }
+.photo-pilates { background-image: url(../images/pilates.jpg); }
+.photo-meditation { background-image: url(../images/meditation.jpg); }
+.photo-stretching { background-image: url(../images/stretching.jpg); }
+.photo-accueil { background-image: url(../images/accueil.jpg); }
