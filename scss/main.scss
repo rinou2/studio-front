@@ -57,3 +57,60 @@ footer.footer {
 .photo-meditation { background-image: url(../images/meditation.jpg); }
 .photo-stretching { background-image: url(../images/stretching.jpg); }
 .photo-accueil { background-image: url(../images/accueil.jpg); }
+
+.sous-titre {
+  font-size: 17px;
+  color: #55605A;
+  margin-bottom: 32px;
+}
+
+.discipline {
+  padding: 16px 0;
+  border-top: 1px solid #E1E5E1;
+
+  .discipline-titre {
+    display: flex;
+    justify-content: space-between;
+    font-weight: 700;
+  }
+
+  .duree {
+    font-size: 14px;
+    color: #55605A;
+  }
+
+  p {
+    font-size: 14px;
+    color: #55605A;
+    margin-bottom: 8px;
+  }
+}
+
+.niveau {
+  font-size: 12px;
+  font-weight: 700;
+  padding: 4px 10px;
+  background-color: #E3ECE7;
+  color: #1E3F34;
+}
+
+.formule {
+  padding: 24px;
+  height: 100%;
+
+  .prix {
+    font-size: 36px;
+    font-weight: 800;
+    margin-bottom: 8px;
+  }
+
+  p {
+    font-size: 14px;
+    color: #55605A;
+    margin-bottom: 4px;
+  }
+
+  .validite {
+    font-size: 13px;
+  }
+}
