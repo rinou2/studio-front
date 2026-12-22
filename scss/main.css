@@ -12132,4 +12132,58 @@ footer.footer p {
 }
 .formule .validite {
   font-size: 13px;
+}
+
+.semaine {
+  display: flex;
+  align-items: center;
+  margin-bottom: 24px;
+}
+.semaine span {
+  font-size: 17px;
+  font-weight: 700;
+  padding: 0 12px;
+}
+
+.jour {
+  font-size: 15px;
+  font-weight: 800;
+  padding-bottom: 8px;
+  border-bottom: 2px solid #2F5D4E;
+}
+
+.seance {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 12px;
+  margin-bottom: 10px;
+  color: #1C2420;
+  text-decoration: none;
+}
+.seance .heure {
+  font-size: 14px;
+  font-weight: 800;
+}
+.seance .cours {
+  font-size: 15px;
+  font-weight: 700;
+}
+.seance .salle {
+  font-size: 13px;
+  color: #55605A;
+  margin-bottom: 8px;
+}
+
+.seance-complet {
+  background-color: #ECEEEB;
+  color: #5E6863;
+}
+
+.complet {
+  font-size: 12px;
+  font-weight: 700;
+  padding: 4px 10px;
+  background-color: #8A4A2C;
+  color: #fff;
 }/*# sourceMappingURL=main.css.map */
