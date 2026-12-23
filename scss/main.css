@@ -12186,4 +12186,25 @@ footer.footer p {
   padding: 4px 10px;
   background-color: #8A4A2C;
   color: #fff;
+}
+
+.connexion {
+  max-width: 460px;
+  margin: 24px auto;
+  padding: 40px;
+}
+.connexion h1, .connexion .h1 {
+  font-size: 32px;
+  font-weight: 800;
+}
+.connexion .form-label {
+  font-size: 14px;
+  font-weight: 600;
+}
+.connexion .form-control {
+  height: 44px;
+}
+.connexion p {
+  font-size: 14px;
+  color: #55605A;
 }/*# sourceMappingURL=main.css.map */
