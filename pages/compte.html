@@ -1,0 +1,57 @@
+<div class="container p-4">
+  <h1 class="mb-4">Mon compte</h1>
+
+  <div class="row g-4">
+
+    <div class="col-12 col-lg-8">
+      <form class="carte bg-white border rounded">
+        <h2>Mes informations</h2>
+
+        <div class="row row-cols-2">
+          <div class="col mb-3">
+            <label for="PrenomInput" class="form-label">Prénom</label>
+            <input type="text" class="form-control" id="PrenomInput" value="Léa">
+          </div>
+          <div class="col mb-3">
+            <label for="NomInput" class="form-label">Nom</label>
+            <input type="text" class="form-control" id="NomInput" value="Martin">
+          </div>
+        </div>
+
+        <div class="mb-3">
+          <label for="EmailInput" class="form-label">Adresse e-mail</label>
+          <input type="email" class="form-control" id="EmailInput" value="lea.martin@mail.fr">
+        </div>
+
+        <div class="mb-3">
+          <label for="NiveauSelect" class="form-label">Niveau</label>
+          <select class="form-select" id="NiveauSelect">
+            <option>Débutant</option>
+            <option>Intermédiaire</option>
+            <option>Confirmé</option>
+          </select>
+        </div>
+
+        <div class="mb-3">
+          <label for="ContreIndications" class="form-label">Contre-indications</label>
+          <textarea class="form-control" id="ContreIndications" rows="3">Légère douleur au genou droit.</textarea>
+        </div>
+
+        <button type="submit" class="btn btn-primary">Enregistrer</button>
+
+        <div class="pt-4">
+          <a href="/editPassword">Modifier mon mot de passe</a>
+        </div>
+      </form>
+    </div>
+
+    <div class="col-12 col-lg-4">
+      <div class="carte bg-white border border-danger rounded">
+        <h2 class="h4 text-danger">Supprimer mon compte</h2>
+        <p class="info">Vos données et vos réservations à venir seront supprimées. Cette action est définitive.</p>
+        <button type="button" class="btn btn-danger">Supprimer mon compte</button>
+      </div>
+    </div>
+
+  </div>
+</div>

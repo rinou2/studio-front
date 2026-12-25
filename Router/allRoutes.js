@@ -7,6 +7,9 @@ export const allRoutes = [
     new Route("/planning", "Planning", "/pages/planning.html"),
     new Route("/connexion", "Connexion", "/pages/connexion.html"),
     new Route("/inscription", "Inscription", "/pages/inscription.html"),
+    new Route("/compte", "Mon compte", "/pages/compte.html"),
+    new Route("/mes-reservations", "Mes réservations", "/pages/mes-reservations.html"),
+    new Route("/reserver", "Réserver", "/pages/reserver.html"),
 ];
 
 //Le titre s'affiche comme ceci : Route.titre - websitename

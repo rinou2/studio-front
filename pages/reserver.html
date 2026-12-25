@@ -1,0 +1,53 @@
+<div class="container p-4">
+  <h1 class="mb-4">Réserver une séance</h1>
+
+  <div class="row g-4">
+
+    <div class="col-12 col-lg-5">
+      <div class="carte bg-white border rounded">
+        <p class="petit-titre">SÉANCE CHOISIE</p>
+        <h2>Vinyasa</h2>
+        <p>Jeudi 14 janvier 2027 · 18h00 – 19h00<br>
+           Salle Soleil · avec Camille<br>
+           Niveau conseillé : confirmé</p>
+
+        <div class="border-top pt-3">
+          <div class="d-flex justify-content-between fw-bold mb-2">
+            <span>Places disponibles</span>
+            <span class="text-primary">4 sur 12</span>
+          </div>
+          <div class="barre">
+            <div class="barre-remplie"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-12 col-lg-7">
+      <form class="carte bg-white border rounded">
+        <p class="form-label">Nombre de places</p>
+        <div class="d-flex gap-3 mb-3">
+          <label class="choix-place border rounded">
+            <input class="form-check-input" type="radio" name="places" value="1" checked>
+            1 place
+          </label>
+          <label class="choix-place border rounded">
+            <input class="form-check-input" type="radio" name="places" value="2">
+            2 places
+          </label>
+        </div>
+
+        <div class="mb-3">
+          <label for="ContreIndicationsInput" class="form-label">Contre-indications</label>
+          <textarea class="form-control" id="ContreIndicationsInput" rows="3">Légère douleur au genou droit.</textarea>
+          <p class="info mt-1">Pré-rempli depuis votre profil.</p>
+        </div>
+
+        <p class="info">Annulation ou modification possible jusqu'à 2 heures avant la séance.</p>
+
+        <a href="/mes-reservations" class="btn btn-primary">Confirmer la réservation</a>
+      </form>
+    </div>
+
+  </div>
+</div>

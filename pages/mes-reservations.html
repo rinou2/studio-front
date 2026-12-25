@@ -1,0 +1,64 @@
+<div class="container p-4">
+  <h1 class="mb-4">Mes réservations</h1>
+
+  <ul class="nav nav-pills onglets mb-4">
+    <li class="nav-item">
+      <button class="nav-link active" type="button" data-bs-toggle="pill" data-bs-target="#aVenir">À venir (3)</button>
+    </li>
+    <li class="nav-item">
+      <button class="nav-link" type="button" data-bs-toggle="pill" data-bs-target="#passees">Passées (1)</button>
+    </li>
+  </ul>
+
+  <div class="tab-content">
+
+    <div class="tab-pane show active" id="aVenir">
+      <div class="reservation bg-white border rounded">
+        <div class="date-seance rounded">14<br>janv.</div>
+        <div class="flex-grow-1">
+          <h2 class="h5 mb-1">Vinyasa</h2>
+          <p class="info mb-0">Jeudi 14 janv. · 18h00 · Salle Soleil · Camille · 1 place</p>
+        </div>
+        <div class="d-flex gap-2">
+          <a href="/reserver" class="btn btn-outline-primary">Modifier</a>
+          <button type="button" class="btn btn-outline-danger">Annuler</button>
+        </div>
+      </div>
+
+      <div class="reservation bg-white border rounded">
+        <div class="date-seance rounded">18<br>janv.</div>
+        <div class="flex-grow-1">
+          <h2 class="h5 mb-1">Yin yoga</h2>
+          <p class="info mb-0">Lundi 18 janv. · 09h30 · Salle Soleil · Inès · 2 places</p>
+        </div>
+        <div class="d-flex gap-2">
+          <a href="/reserver" class="btn btn-outline-primary">Modifier</a>
+          <button type="button" class="btn btn-outline-danger">Annuler</button>
+        </div>
+      </div>
+
+      <div class="reservation bg-white border rounded">
+        <div class="date-seance rounded">20<br>janv.</div>
+        <div class="flex-grow-1">
+          <h2 class="h5 mb-1">Pilates mat</h2>
+          <p class="info mb-0">Mercredi 20 janv. · 12h15 · Salle Lune · Hugo · 1 place</p>
+        </div>
+        <div class="d-flex gap-2">
+          <a href="/reserver" class="btn btn-outline-primary">Modifier</a>
+          <button type="button" class="btn btn-outline-danger">Annuler</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="tab-pane" id="passees">
+      <div class="reservation bg-white border rounded">
+        <div class="date-seance rounded">7<br>janv.</div>
+        <div class="flex-grow-1">
+          <h2 class="h5 mb-1">Vinyasa</h2>
+          <p class="info mb-0">Jeudi 7 janv. · 18h00 · Salle Soleil · Camille · 1 place</p>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
