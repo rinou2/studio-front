@@ -234,20 +234,6 @@ main{
   font-size: 13px;
   font-weight: 700;
 }
-
-.barre {
-  height: 10px;
-  background-color: #E3ECE7;
-  border-radius: 10px;
-}
-
-.barre-remplie {
-  width: 67%;
-  height: 100%;
-  background-color: #2F5D4E;
-  border-radius: 10px;
-}
-
 .choix-place {
   flex: 1;
   padding: 14px 16px;
@@ -257,4 +243,119 @@ main{
 
 .choix-place:has(input:checked) {
   background-color: #E3ECE7;
+}
+
+.admin {
+  display: flex;
+  min-height: 100vh;
+}
+
+.admin-cote {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  width: 240px;
+  padding: 24px 16px;
+  background-color: #1C2420;
+}
+
+.admin-nom {
+  margin: 0;
+  padding: 0 14px;
+  color: #fff;
+  font-size: 18px;
+  font-weight: 800;
+}
+
+.admin-role {
+  padding: 0 14px;
+  color: #A9B5AE;
+  font-size: 13px;
+}
+
+.admin-cote a {
+  padding: 10px 14px;
+  border-radius: 10px;
+  color: #D5DED8;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.admin-cote a:hover,
+.admin-cote a.active {
+  background-color: #2F5D4E;
+  color: #fff;
+}
+
+.admin-cote .admin-retour {
+  margin-top: 24px;
+}
+
+.admin-contenu {
+  flex: 1;
+  min-width: 0;
+  padding: 40px;
+}
+
+body:has(.admin) header,
+body:has(.admin) footer {
+  display: none;
+}
+
+@media (max-width: 991px) {
+  .admin {
+    flex-direction: column;
+  }
+
+  .admin-cote {
+    width: 100%;
+  }
+
+  .admin-contenu {
+    padding: 24px;
+  }
+}
+.admin .table {
+  --bs-table-bg: #fff;
+}
+
+.admin .table thead {
+  --bs-table-bg: #F5F6F3;
+}
+
+.admin .table th,
+.admin .table td {
+  padding: 14px 16px;
+}
+
+.admin .table th {
+  color: #55605A;
+  font-size: 12px;
+  text-transform: uppercase;
+}
+
+.admin .table tbody tr:last-child td {
+  border-bottom: none;
+}
+.photo-admin .photo {
+  height: 160px;
+  background-size: cover;
+  background-position: center;
+}
+
+.photo-admin .photo-salle-soleil {
+  background-image: url("/images/salle-soleil.jpg");
+}
+
+.photo-admin .photo-vinyasa {
+  background-image: url("/images/vinyasa.jpg");
+}
+
+.photo-admin .photo-pilates {
+  background-image: url("/images/pilates.jpg");
+}
+@media (max-width: 767px) {
+  .ton-titre {
+    font-size: 40px;
+  }
 }

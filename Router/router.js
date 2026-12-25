@@ -31,7 +31,17 @@ const LoadContentPage = async () => {
   const html = await fetch(actualRoute.pathHtml).then((data) => data.text());
   // Ajout du contenu HTML à l'élément avec l'ID "main-page"
   document.getElementById("main-page").innerHTML = html;
+  const menuAdmin = document.getElementById("menuAdmin");
 
+if (menuAdmin) {
+  menuAdmin.innerHTML = await fetch("/pages/admin/menu.html").then((data) => data.text());
+
+  menuAdmin.querySelectorAll("a").forEach((lien) => {
+    if (lien.getAttribute("href") === window.location.pathname) {
+      lien.classList.add("active");
+    }
+  });
+}
   // Ajout du contenu JavaScript
   if (actualRoute.pathJS != "") {
     // Création d'une balise script

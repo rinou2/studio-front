@@ -1,0 +1,70 @@
+<div class="admin">
+  <aside class="admin-cote" id="menuAdmin"></aside>
+
+  <div class="admin-contenu">
+    <h1 class="mb-4">Galerie</h1>
+
+    <div class="row g-4">
+      <div class="col-12 col-lg-8">
+        <div class="row row-cols-1 row-cols-md-2 g-3">
+          <div class="col">
+            <div class="photo-admin bg-white border rounded p-3 h-100">
+              <div class="photo photo-salle-soleil rounded mb-3"></div>
+              <h2 class="h6">La Salle Soleil</h2>
+              <p class="small">La grande salle lumineuse.</p>
+              <button type="button" class="btn btn-outline-primary btn-sm">Modifier</button>
+              <button type="button" class="btn btn-outline-danger btn-sm">Supprimer</button>
+            </div>
+          </div>
+          <div class="col">
+            <div class="photo-admin bg-white border rounded p-3 h-100">
+              <div class="photo photo-vinyasa rounded mb-3"></div>
+              <h2 class="h6">Cours de Vinyasa</h2>
+              <p class="small">Un cours du soir, tapis en place.</p>
+              <button type="button" class="btn btn-outline-primary btn-sm">Modifier</button>
+              <button type="button" class="btn btn-outline-danger btn-sm">Supprimer</button>
+            </div>
+          </div>
+          <div class="col">
+            <div class="photo-admin bg-white border rounded p-3 h-100">
+              <div class="photo photo-pilates rounded mb-3"></div>
+              <h2 class="h6">Pilates sur tapis</h2>
+              <p class="small">Renforcement dans la petite salle.</p>
+              <button type="button" class="btn btn-outline-primary btn-sm">Modifier</button>
+              <button type="button" class="btn btn-outline-danger btn-sm">Supprimer</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-12 col-lg-4">
+        <form class="bg-white border rounded p-4">
+          <h2 class="h4 mb-3">Ajouter une photo</h2>
+
+          <div class="mb-3">
+            <label for="TitreInput" class="form-label">Titre</label>
+            <textarea class="form-control" id="TitreInput" rows="1" placeholder="La Salle Soleil"></textarea>
+          </div>
+          <div class="mb-3">
+            <label for="DescriptionInput" class="form-label">Description</label>
+            <textarea class="form-control" id="DescriptionInput" rows="3" placeholder="Quelques mots sur la photo"></textarea>
+          </div>
+          <div class="mb-3">
+            <label for="FichierSelect" class="form-label">Photo</label>
+            <select class="form-select" id="FichierSelect">
+              <option>salle-soleil.jpg</option>
+              <option>vinyasa.jpg</option>
+              <option>pilates.jpg</option>
+              <option>meditation.jpg</option>
+              <option>stretching.jpg</option>
+              <option>accueil.jpg</option>
+            </select>
+          </div>
+
+          <button type="submit" class="btn btn-primary">Enregistrer</button>
+          <button type="reset" class="btn btn-outline-primary">Annuler</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</div>
