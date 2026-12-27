@@ -39,13 +39,17 @@
         <li class="nav-item">
           <a class="nav-link" href="/mes-reservations">Mes réservations</a>
         </li>
-        <li class="nav-item">
-          <a class="nav-link" href="/compte">Mon compte</a>
+        <li class="nav-item" data-show="admin">
+          <a class="nav-link" href="/admin" data-show="connected">Mon compte</a>
+        </li>
+        <li class="nav-item" data-show="client">
+          <a class="nav-link" href="/compte" data-show="connected">Mon compte</a>
         </li>
       </ul>
     <div class="d-flex gap-3 ms-auto">
-        <a href="/connexion" class="btn btn-outline-primary">Connexion</a>
-        <a href="/inscription" class="btn btn-primary">Créer un compte</a>
+        <a href="/connexion" class="btn btn-outline-primary" data-show="disconnected">Connexion</a>
+        <button type="button" class="btn btn-outline-primary" id="deconnexion-btn" data-show="connected">Déconnexion</button>
+        <a href="/inscription" class="btn btn-primary" data-show="disconnected">Créer un compte</a>
     </div>
     </div>
   </div>
@@ -69,6 +73,7 @@
             </div>
         </div>
     </footer>
+    <script src="/pages/js/script.js"></script>
     <script type="module" src="/Router/router.js"></script>
     <script src="node_modules/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
 </body>
