@@ -1,7 +1,7 @@
 const tokenCookieName = "accesstoken";
 const RoleCookieName = "role";
 const deconnexionBtn = document.getElementById("deconnexion-btn");
-
+const apiUrl = "http://127.0.0.1:8000/";
 deconnexionBtn.addEventListener("click", signout);
 
 
