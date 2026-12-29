@@ -16,7 +16,7 @@ export const allRoutes = [
     new Route("/admin/formules", "Admin formules", "/pages/admin/admin-formules.html",["admin"]),
     new Route("/admin", "Tableau de bord", "/pages/admin/admin-dashboard.html",["admin"]),
     new Route("/admin/studio", "Admin studio", "/pages/admin/admin-studio.html",["admin"]),
-    new Route("/admin/galerie", "Admin galerie", "/pages/admin/admin-galerie.html",["admin"]),
+    new Route("/admin/galerie", "Admin galerie", "/pages/admin/admin-galerie.html",["admin"], "/pages/js/galerie.js"),
 ];
 
 //Le titre s'affiche comme ceci : Route.titre - websitename
