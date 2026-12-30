@@ -102,7 +102,7 @@ function getInfosUser(){
         redirect: 'follow'
     };
 
-    fetch(apiUrl+"account/me", requestOptions)
+    return fetch(apiUrl+"account/me", requestOptions)
     .then(response => {
         if(response.ok){
             return response.json();

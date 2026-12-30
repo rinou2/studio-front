@@ -4,8 +4,73 @@
   <div class="admin-contenu">
     <div class="d-flex flex-wrap justify-content-between align-items-center gap-3 mb-4">
       <h1 class="mb-0">Disciplines</h1>
-      <button type="button" class="btn btn-primary">+ Ajouter une discipline</button>
+      <button type="button" class="btn btn-primary" id="btnAjouterDiscipline">+ Ajouter une discipline</button>
     </div>
+<p id="messageAdmin"></p>
+    
+<form class="carte bg-white border rounded mb-4 d-none" id="formDiscipline">
+      
+<h2 class="h4" id="titreFormDiscipline">Ajouter une discipline</h2>
+      
+<div class="mb-3">
+        
+<label for="TitreInput" class="form-label">Titre</label>
+        
+<input type="text" class="form-control" id="TitreInput" required>
+      
+</div>
+      
+<div class="mb-3">
+        
+<label for="DescriptionInput" class="form-label">Description</label>
+        
+<textarea class="form-control" id="DescriptionInput" rows="2" required></textarea>
+      
+</div>
+      
+<div class="row">
+        
+<div class="col-md-4 mb-3">
+          
+<label for="CategorieSelect" class="form-label">Catégorie</label>
+          
+<select class="form-select" id="CategorieSelect" required></select>
+        
+</div>
+        
+<div class="col-md-4 mb-3">
+          
+<label for="NiveauDiscipline" class="form-label">Niveau</label>
+          
+<select class="form-select" id="NiveauDiscipline" required>
+            
+<option>Tous niveaux</option>
+            
+<option>Débutant</option>
+            
+<option>Intermédiaire</option>
+            
+<option>Confirmé</option>
+          
+</select>
+        
+</div>
+        
+<div class="col-md-4 mb-3">
+          
+<label for="DureeInput" class="form-label">Durée (minutes)</label>
+          
+<input type="number" class="form-control" id="DureeInput" min="15" max="180" value="60" required>
+        
+</div>
+      
+</div>
+      
+<button type="submit" class="btn btn-primary">Enregistrer</button>
+      
+<button type="button" class="btn btn-outline-primary" id="btnFermerDiscipline">Fermer</button>
+    
+</form>
 
     <div class="bg-white border rounded overflow-hidden">
       <div class="table-responsive">
@@ -19,38 +84,7 @@
               <th>Actions</th>
             </tr>
           </thead>
-          <tbody>
-            <tr>
-              <td class="fw-bold">Hatha yoga</td>
-              <td>Yoga</td>
-              <td>Tous niveaux</td>
-              <td>60 min</td>
-              <td>
-                <button type="button" class="btn btn-outline-primary btn-sm">Modifier</button>
-                <button type="button" class="btn btn-outline-danger btn-sm">Supprimer</button>
-              </td>
-            </tr>
-            <tr>
-              <td class="fw-bold">Vinyasa</td>
-              <td>Yoga</td>
-              <td>Confirmé</td>
-              <td>60 min</td>
-              <td>
-                <button type="button" class="btn btn-outline-primary btn-sm">Modifier</button>
-                <button type="button" class="btn btn-outline-danger btn-sm">Supprimer</button>
-              </td>
-            </tr>
-            <tr>
-              <td class="fw-bold">Pilates mat</td>
-              <td>Pilates</td>
-              <td>Débutant</td>
-              <td>45 min</td>
-              <td>
-                <button type="button" class="btn btn-outline-primary btn-sm">Modifier</button>
-                <button type="button" class="btn btn-outline-danger btn-sm">Supprimer</button>
-              </td>
-            </tr>
-          </tbody>
+          <tbody id="listeAdminDisciplines"></tbody>
         </table>
       </div>
     </div>
