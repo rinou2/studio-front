@@ -16,20 +16,19 @@ jobs:
       - name: 📂 Install npm dependencies
         run: npm install
 
+      - name: 📂 Install lftp
+        run: sudo apt-get update && sudo apt-get install -y lftp
+
       - name: 📂 Sync files
-        uses: SamKirkland/FTP-Deploy-Action@v4.3.5
-        with:
-          server: ftp-studio-equilibre2.alwaysdata.net
-          username: studio-equilibre2
-          protocol: ftps
-          password: ${{ secrets.ftp_password }}
-          exclude: |
-            **/.git*
-            **/.git*/**
-            **/node_modules/bootstrap/scss/**
-            **/node_modules/bootstrap/js/**
-            **/node_modules/bootstrap-icons/icons/**
-            **/node_modules/@popperjs/**
-            **/node_modules/bootstrap/dist/css/bootstrap-*
-            **/*.map
-          server-dir: /www/
+        env:
+          LFTP_PASSWORD: ${{ secrets.ftp_password }}
+        run: |
+          lftp --env-password -u studio-equilibre2 ftp-studio-equilibre2.alwaysdata.net -e "
+          set cmd:fail-exit true;
+          set ftp:ssl-force true;
+          set ftp:ssl-protect-data true;
+          set net:max-retries 10;
+          set net:timeout 20;
+          set net:reconnect-interval-base 5;
+          mirror -R --verbose -x ^\.git -x ^node_modules/@popperjs/ -x ^node_modules/bootstrap/js/ -x ^node_modules/bootstrap/scss/ -x ^node_modules/bootstrap/dist/css/bootstrap- -x ^node_modules/bootstrap-icons/icons/ -x \.map$ ./ /www/;
+          bye"
