@@ -21,6 +21,7 @@ jobs:
         with:
           server: ftp-studio-equilibre2.alwaysdata.net
           username: studio-equilibre2
+          protocol: ftps
           password: ${{ secrets.ftp_password }}
           exclude: |
             **/.git*
