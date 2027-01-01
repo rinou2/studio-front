@@ -8,7 +8,7 @@ export const allRoutes = [
     new Route("/connexion", "Connexion", "/pages/connexion.html",["disconnected"],"/pages/js/connexion.js"),
     new Route("/inscription", "Inscription", "/pages/inscription.html",["disconnected"],"/pages/js/inscription.js"),
     new Route("/compte", "Mon compte", "/pages/compte.html",["client"],"/pages/js/compte.js"),
-    new Route("/mes-reservations", "Mes réservations", "/pages/mes-reservations.html",["client"],"/pages/js/mes-reservations.js"),
+    new Route("/mes-reservations", "Mes réservations", "/pages/mes-reservations.html",["client"],"/pages/js/reservations.js"),
     new Route("/reserver", "Réserver", "/pages/reserver.html",["client"],"/pages/js/reserver.js"),
     new Route("/admin/reservations", "Admin réservations", "/pages/admin/admin-reservations.html",["admin"]),
     new Route("/admin/disciplines", "Admin disciplines", "/pages/admin/admin-disciplines.html",["admin"], "/pages/js/admin-disciplines.js"),
